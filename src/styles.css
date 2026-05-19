@@ -1,0 +1,71 @@
+:root {
+  /* Solar Brothers brand tokens — must match prototype/ */
+  --sbm-canvas: #f4ecd8;
+  --sbm-ink: #1f2a1c;
+  --sbm-moss: #2f5d3a;
+  --sbm-leaf: #6faa4a;
+  --sbm-solar: #e97a1a;
+  --sbm-amber: #e8b547;
+  --sbm-sky: #7cb6c4;
+  --sbm-clay: #b85540;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--sbm-canvas);
+  font-family: "DM Mono", ui-monospace, Menlo, monospace;
+  color: var(--sbm-ink);
+}
+
+#stage {
+  position: fixed;
+  inset: 0;
+}
+
+.hud {
+  position: fixed;
+  top: 14px;
+  left: 14px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background: var(--sbm-ink);
+  color: var(--sbm-canvas);
+  padding: 8px 12px;
+  border-radius: 18px 6px 18px 6px;
+  line-height: 1.55;
+  pointer-events: none;
+}
+
+.hud .label {
+  color: var(--sbm-solar);
+}
+
+.hud .muted {
+  opacity: 0.55;
+}
+
+.hud-tr {
+  position: fixed;
+  top: 14px;
+  right: 14px;
+  font-size: 10px;
+  text-align: right;
+  opacity: 0.6;
+  color: var(--sbm-ink);
+  background: rgba(244, 236, 216, 0.7);
+  padding: 6px 10px;
+  border-radius: 4px;
+  pointer-events: none;
+  line-height: 1.6;
+}
